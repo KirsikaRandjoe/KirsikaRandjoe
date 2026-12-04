@@ -19,13 +19,27 @@ data analytics, data engineering and AI-driven solutions.
 
 ## Technologies & Tools
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power_Query-107C41?style=for-the-badge)
-![DAX](https://img.shields.io/badge/DAX-E6B800?style=for-the-badge)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="left">
+  <a href="https://www.microsoft.com/power-platform/products/power-bi">
+    <img src="./power-bi.svg" width="32" height="32" alt="Power BI" title="Power BI">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.microsoft.com/sql-server">
+    <img src="./sql-server.svg" width="32" height="32" alt="SQL Server" title="SQL Server">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.microsoft.com/microsoft-365/excel">
+    <img src="./excel.svg" width="32" height="32" alt="Excel" title="Excel">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.microsoft.com/power-platform/products/power-automate">
+    <img src="./power-automate.svg" width="32" height="32" alt="Power Automate" title="Power Automate">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/KirsikaRandjoe">
+    <img src="./github.svg" width="32" height="32" alt="GitHub" title="GitHub">
+  </a>
+</p>
 
 ## Areas of expertise
 
