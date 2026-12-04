@@ -1,5 +1,5 @@
 
-# Hi, I'm Kirsika Randjõe
+# Hi, my name is Kirsika
 
 ### Finance | Data Analytics | Business Intelligence | Automation
 
