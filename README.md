@@ -1,47 +1,55 @@
-
 # Hi, my name is Kirsika
 
-### Finance | Data Analytics | Business Intelligence | Automation
+### Finance · Data Analytics · Business Intelligence · Automation
 
 > Turning data into better business decisions.
 
-## About me
+## About Me
 
-I am a finance professional with a strong interest in
-data analytics, technology and business process automation.
+I am a finance professional with a strong interest in data analytics, technology and business process automation.
 
-My focus is on connecting financial expertise with modern
-analytical tools to improve reporting, operational efficiency
-and strategic decision-making.
+My focus is on connecting financial expertise with modern analytical tools to improve reporting, operational efficiency and strategic decision-making.
 
-I am currently developing my technical expertise in
-data analytics, data engineering and AI-driven solutions.
+I am currently developing my technical expertise in data analytics, data engineering and AI-driven solutions.
 
 ## Technologies & Tools
 
-<p align="left">
-  <a href="https://www.microsoft.com/power-platform/products/power-bi">
-    <img src="./power-bi.svg" width="32" height="32" alt="Power BI" title="Power BI">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.microsoft.com/sql-server">
-    <img src="./sql-server.svg" width="32" height="32" alt="SQL Server" title="SQL Server">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.microsoft.com/microsoft-365/excel">
-    <img src="./excel.svg" width="32" height="32" alt="Excel" title="Excel">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.microsoft.com/power-platform/products/power-automate">
-    <img src="./power-automate.svg" width="32" height="32" alt="Power Automate" title="Power Automate">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/KirsikaRandjoe">
-    <img src="./github.svg" width="32" height="32" alt="GitHub" title="GitHub">
-  </a>
-</p>
+<table>
+  <tr>
+    <td align="center" width="110">
+      <a href="https://www.microsoft.com/power-platform/products/power-bi">
+        <img src="./icons/power-bi.svg" width="48" height="48" alt="Power BI"><br>
+        <sub><b>Power BI</b></sub>
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://www.microsoft.com/sql-server">
+        <img src="./icons/sql-server.svg" width="48" height="48" alt="SQL Server"><br>
+        <sub><b>SQL Server</b></sub>
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://www.microsoft.com/microsoft-365/excel">
+        <img src="./icons/excel.svg" width="48" height="48" alt="Excel"><br>
+        <sub><b>Excel</b></sub>
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://www.microsoft.com/power-platform/products/power-automate">
+        <img src="./icons/power-automate.svg" width="48" height="48" alt="Power Automate"><br>
+        <sub><b>Power Automate</b></sub>
+      </a>
+    </td>
+    <td align="center" width="110">
+      <a href="https://github.com/KirsikaRandjoe">
+        <img src="./icons/github.svg" width="48" height="48" alt="GitHub"><br>
+        <sub><b>GitHub</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
-## Areas of expertise
+## Areas of Expertise
 
 - Financial management and reporting
 - Business performance analysis
@@ -53,29 +61,18 @@ data analytics, data engineering and AI-driven solutions.
 
 ## Featured Projects
 
-### Sales Performance Analysis
+### [Sales Performance Analysis](https://github.com/KirsikaRandjoe/SalesReport)
 
-[Explore the repository](https://github.com/KirsikaRandjoe/SalesReport)
+A business intelligence project focused on sales performance, profitability and data-driven insights.
 
-A business intelligence project focused on sales
-performance, profitability and data-driven insights.
+| | |
+|---|---|
+| **Focus** | Sales performance · Budget vs. actual · Profitability · Regional and product performance · Data modelling · KPIs |
+| **Tools** | Power BI · SQL · DAX · Power Query |
 
-**Analytical focus:**
-
-- Sales performance analysis
-- Budget vs. actual comparison
-- Profitability analysis
-- Regional and product performance
-- Data modelling and transformation
-- Business performance indicators
-
-**Technologies:** Power BI, SQL, DAX, Power Query
+[→ Explore the repository](https://github.com/KirsikaRandjoe/SalesReport)
 
 ## Currently Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-475569?style=for-the-badge)
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-6366F1?style=for-the-badge)
 
 - Advanced SQL
 - Python for data analytics
@@ -86,11 +83,9 @@ performance, profitability and data-driven insights.
 
 ## Professional Interests
 
-Finance × Data × Technology
+**Finance × Data × Technology**
 
-My goal is to develop scalable, reliable and automated
-solutions that transform complex business data into
-actionable insights.
+My goal is to develop scalable, reliable and automated solutions that transform complex business data into actionable insights.
 
 ---
 
